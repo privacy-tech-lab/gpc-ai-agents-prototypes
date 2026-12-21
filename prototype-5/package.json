@@ -13,7 +13,7 @@
     "test": "jest tests/ --runInBand"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
     "jest": "^30.5.2"
